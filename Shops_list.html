@@ -1,0 +1,1242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="Keywords" content="Expo 35 - more description" />
+    <meta name="description" content="Expo 35 - more description" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Expo 35</title>
+    <link rel="icon" type="image/png" href="images/icon.png" />
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="css/font-awesome.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/swiper.css" />
+    <link rel="stylesheet" type="text/css" href="css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/jquery.rateyo.min.css" />
+    <link href="https://fonts.googleapis.com/css?family=Poppins&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Cairo&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+
+<body>
+    <div class="Body_overlay"></div>
+    <!-- Start head Section -->
+    <div class="headSection fixed-top">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-6">
+                    <div class="RightBar">
+                        <ul>
+                            <li class="rightBarList">
+                                <h5><img src="images/adidass.png" alt=""> Exhibition Name</h5>
+                            </li>
+                            <li class="rightBarList">
+                                <div class="timer">
+                                    <ul>
+                                        <li><span id="days"></span>D</li>
+                                        <li><span id="hours"></span>H</li>
+                                        <li><span id="minutes"></span>M</li>
+                                        <li><span id="seconds"></span>S</li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="rightBarList">
+                                <i class="fa fa-map-marker" aria-hidden="true"></i>
+                                <div class="location text-truncate"> Kuwait, Hawalli, Salmia, Kuwait,
+                                    Hawalli, Salmia, block11</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="Links">
+                        <ul>
+                            <li><a href="#">Exhibitor</a></li>
+                            <li><a href="#">Visitor</a></li>
+                            <li><a href="#">Login</a></li>
+                            <li>
+                                <select class="form-control" id="lang" name="lang" required>
+                                    <option value="En">English</option>
+                                    <option value="Ar">Arabic</option>
+                                </select>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End head Section -->
+
+    <!-- Start navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-light navbar-new-top">
+        <div class="col-lg-3">
+            <a href="#" class="navbar-brand">
+                <img src="images/logo.svg" alt="">
+            </a>
+            <i class="fa fa-search Search_Icon formobile" data-toggle="modal" data-target="#SearchModel"
+                aria-hidden="true"></i>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="row">
+                <div class="col-12">
+                    <div class="search-box">
+                        <a href="#"><i class="fa fa-search"></i></a>
+                        <input type="text" class="form-control" placeholder="Search...">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-3">
+            <div class="links">
+                <ul>
+                    <li>
+                        <a href="#" data-toggle="tooltip" title="Favourite" data-placement="bottom">
+                            <img class="fav" src="images/fav.png" alt="">
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" data-toggle="tooltip" title="Cart" data-placement="bottom">
+                            <img class="cart" src="images/cart.png" alt="">
+                            <div class="CartNumber">
+                                <h5>3</h5>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </nav>
+
+    <nav class="navbar navbar-expand-lg fixed-top navbar-light navbar-new-bottom">
+        <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarContent"
+            aria-controls="#navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span id="CloseNavMenu" class="mx-2 close"><img src="images/cancel.svg" alt=""></span>
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="col-12">
+            <div id="navbarContent" class="collapse navbar-collapse">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a href="#" class="nav-link active">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a id="dropdownMenu1" href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"
+                            class="nav-link dropdown-toggle">Categories</a>
+                        <ul aria-labelledby="dropdownMenu1" class="dropdown-menu border-0">
+                            <li class="dropdown-submenu">
+                                <a id="dropdownMenu2" href="#" role="button" data-toggle="dropdown" aria-haspopup="true"
+                                    aria-expanded="false" class="dropdown-item dropdown-toggle">Category 1</a>
+                                <ul id="dropdownMenu_2" aria-labelledby="dropdownMenu2" class="dropdown-menu border-0">
+                                    <li><a href="#" class="dropdown-item">Subcategory 1</a></li>
+                                    <li><a href="#" class="dropdown-item">Subcategory 2</a></li>
+                                    <li><a href="#" class="dropdown-item">Subcategory 3</a></li>
+                                    <li><a href="#" class="dropdown-item">Subcategory 4</a></li>
+                                    <li><a href="#" class="dropdown-item">Subcategory 5</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#" class="dropdown-item">Category 2</a></li>
+                            <li><a href="#" class="dropdown-item">Category 3</a></li>
+                            <li><a href="#" class="dropdown-item">Category 4</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="#" class="nav-link">News</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">Conferences</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">Contact Us</a></li>
+                    <li class="formobile nav-item">
+                        <a href="#" class="nav-link">
+                            <img class="fav" src="images/favwhite.png" alt="">
+                            My Favourites
+                        </a>
+                    </li>
+                    <li class="formobile nav-item">
+                        <a href="#" class="nav-link">
+                            <img class="cart" src="images/cartwhite.png" alt="">
+                            Shopping Cart
+                        </a>
+                    </li>
+                    <li class="formobile nav-item">
+                        <a href="#" class="nav-link">Exhibitor</a>
+                    </li>
+                    <li class="formobile nav-item">
+                        <a href="#" class="nav-link">Visitor</a>
+                    </li>
+                    <li class="formobile nav-item">
+                        <a href="#" class="nav-link">Login</a>
+                    </li>
+                    <li class="formobile nav-item">
+                        <a href="#" class="nav-link Arabic">عربي</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </nav>
+    <!-- End navbar -->
+
+    <!-- Start Slider -->
+    <div id="ExibitionSlider" class="swiper-container">
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide" style="background-image:url('images/Exhibitor_Slider.png')">
+
+            </div>
+
+            <div class="swiper-slide" style="background-image:url('images/Exhibitor_Slider.png')">
+
+            </div>
+
+            <div class="swiper-slide" style="background-image:url('images/Exhibitor_Slider.png')">
+
+            </div>
+        </div>
+
+    </div>
+    <!-- Add Pagination -->
+    <div id="Exibition_pagination" class="swiper-pagination swiper-pagination-white"></div>
+    <!-- End Slider -->
+
+    <div class="headSectionMob formobile">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="RightBar">
+                        <ul>
+                            <li class="rightBarList">
+                                <h5><img src="images/adidass.png" alt=""> Exhibition Name</h5>
+                            </li>
+                            <li class="rightBarList">
+                                <div class="timer">
+                                    <ul>
+                                        <li><span id="days"></span>D</li>
+                                        <li><span id="hours"></span>H</li>
+                                        <li><span id="minutes"></span>M</li>
+                                        <li><span id="seconds"></span>S</li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="rightBarList">
+                                <i class="fa fa-map-marker" aria-hidden="true"></i>
+                                <div class="location text-truncate"> Kuwait, Hawalli, Salmia, Kuwait,
+                                    Hawalli, Salmia, block11</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Start Shops -->
+    <section id="Shops">
+        <div class="container">
+            <div class="row">
+                <div class="Filter_Btn col-12 mb-4">
+                    <button id="FilterBtn" class="btn"><i class="fa fa-filter" aria-hidden="true"></i> Filter</button>
+                </div>
+                <div class="col-lg-3 Filter_Mobile">
+                    <div class="SortBy">
+                        <div class="title">
+                            <div class="row">
+                                <div class="col-7">
+                                    <div class="MainTitle">
+                                        <span>Filter by price</span>
+                                    </div>
+                                </div>
+                                <div class="col-5">
+                                    <div class="removeFilter">
+                                        <a href="#">Remove Filter</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Under 10.000 KWD
+                                <input id="checkbox-1" name="price" type="checkbox">
+                                <span class="checkmark"></span>
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label>10.000 KWD - 20.000 KWD
+                                <input id="checkbox-2" name="price" type="checkbox">
+                                <span class="checkmark"></span>
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label>20.000 KWD - 30.000 KWD
+                                <input id="checkbox-3" name="price" type="checkbox">
+                                <span class="checkmark"></span>
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label>30.000 KWD - 40.000 KWD
+                                <input id="checkbox-4" name="price" type="checkbox">
+                                <span class="checkmark"></span>
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label>Over 40.000 KWD
+                                <input id="checkbox-5" name="price" type="checkbox">
+                                <span class="checkmark"></span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="SortBy">
+                        <div class="title">
+                            <div class="row">
+                                <div class="col-12">
+                                    <div class="MainTitle">
+                                        <span>Product Type</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>T-shirts
+                                <input id="checkbox-1" name="Type" type="checkbox">
+                                <span class="checkmark"></span>
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label>Pants
+                                <input id="checkbox-2" name="Type" type="checkbox">
+                                <span class="checkmark"></span>
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label>Shoes
+                                <input id="checkbox-3" name="Type" type="checkbox">
+                                <span class="checkmark"></span>
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label>Shorts
+                                <input id="checkbox-4" name="Type" type="checkbox">
+                                <span class="checkmark"></span>
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label>caps
+                                <input id="checkbox-5" name="Type" type="checkbox">
+                                <span class="checkmark"></span>
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label>Socks
+                                <input id="checkbox-6" name="Type" type="checkbox">
+                                <span class="checkmark"></span>
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label>Others
+                                <input id="checkbox-7" name="Type" type="checkbox">
+                                <span class="checkmark"></span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="recentViewed">
+                        <div class="title">
+                            <div class="row">
+                                <div class="col-12">
+                                    <div class="MainTitle">
+                                        <span>Recently viewed</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-12">
+                                <a href="#">
+                                    <div class="recentItem">
+                                        <div class="image">
+                                            <img src="images/item1.png" alt="">
+                                        </div>
+                                        <div class="Itemtitle">
+                                            <h5>The Product Name Will Be Here</h5>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="col-12">
+                                <a href="#">
+                                    <div class="recentItem">
+                                        <div class="image">
+                                            <img src="images/item2.png" alt="">
+                                        </div>
+                                        <div class="Itemtitle">
+                                            <h5>The Product Name Will Be Here</h5>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="col-12">
+                                <a href="#">
+                                    <div class="recentItem">
+                                        <div class="image">
+                                            <img src="images/item3.png" alt="">
+                                        </div>
+                                        <div class="Itemtitle">
+                                            <h5>The Product Name Will Be Here</h5>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-9">
+                    <div class="titleName">
+                        <h4><img src="images/adidass.png" alt=""> Exhibition Name</h4>
+                    </div>
+                    <hr>
+
+                    <div class="row">
+
+                        <div class="col-md-9 col-12">
+                            <div class="filterSort">
+                                <ul>
+                                    <li>
+                                        <span>Sort by</span>
+                                        <select class="form-control w-auto" id="sort" name="sort" required>
+                                            <option value="Recommended">Recommended</option>
+                                            <option value="Name">Name</option>
+                                            <option value="Size">Size</option>
+                                        </select>
+                                    </li>
+                                    <li>
+                                        <span class="text-center">Display</span>
+                                        <select class="form-control w-auto selectDisplay"
+                                            id="page" name="page" required>
+                                            <option value="6">6</option>
+                                            <option value="9">9</option>
+                                            <option value="12">12</option>
+                                        </select>
+                                        <span class="perpage">per page</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="col-md-3 col-12 d-lg-block d-md-block d-sm-none d-none">
+                            <div class="viewMode">
+                                <ul>
+                                    <li><a href="Shops_grid.html#Shops"><img src="images/view-grid.png" alt=""></a></li>
+                                    <li><a href="#"><img class="selected" src="images/view-list.png" alt=""></a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <hr>
+                    <div class="row">
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-12">
+                            <div class="Shop_item Shop_Item_List">
+                                <div class="image">
+                                    <img src="images/Exhibitor_item1.png" alt="">
+                                    <div class="overlay">
+                                        <div class="SelectFav">
+                                            <img class="favShop" src="images/favShop.png" alt="">
+                                            <a href="#"><img class="cartShop" src="images/cartShop.png" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="title">
+                                    <h5 class="text-truncate">The Product Name Will Be Here</h5>
+                                </div>
+                                <div class="rateYo text-center m-auto"></div>
+                                <div class="Reviews">
+                                    <p>Reviews | <span>1</span></p>
+                                </div>
+                                <div class="price">
+                                    <span>22.123 KWD</span>
+                                </div>
+                                <div class="CartBtnList">
+                                    <button class="btn"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart</button>
+                                </div>
+                                <div class="SelectFavList">
+                                    <img class="favShop" src="images/favShop.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-12">
+                            <div class="Shop_item Shop_Item_List">
+                                <div class="image">
+                                    <img src="images/Exhibitor_item2.png" alt="">
+                                    <div class="overlay">
+                                        <div class="SelectFav">
+                                            <img class="favShop" src="images/favShop.png" alt="">
+                                            <a href="#"><img class="cartShop" src="images/cartShop.png" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="title">
+                                    <h5 class="text-truncate">The Product Name Will Be Here</h5>
+                                </div>
+                                <div class="rateYo text-center m-auto"></div>
+                                <div class="Reviews">
+                                    <p>Reviews | <span>1</span></p>
+                                </div>
+                                <div class="price">
+                                    <span>22.123 KWD</span>
+                                </div>
+                                <div class="CartBtnList">
+                                    <button class="btn"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart</button>
+                                </div>
+                                <div class="SelectFavList">
+                                    <img class="favShop" src="images/favShop.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-12">
+                            <div class="Shop_item Shop_Item_List">
+                                <div class="image">
+                                    <img src="images/Exhibitor_item3.png" alt="">
+                                    <div class="overlay">
+                                        <div class="SelectFav">
+                                            <img class="favShop" src="images/favShop.png" alt="">
+                                            <a href="#"><img class="cartShop" src="images/cartShop.png" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="title">
+                                    <h5 class="text-truncate">The Product Name Will Be Here</h5>
+                                </div>
+                                <div class="rateYo text-center m-auto"></div>
+                                <div class="Reviews">
+                                    <p>Reviews | <span>1</span></p>
+                                </div>
+                                <div class="price">
+                                    <span>22.123 KWD</span>
+                                </div>
+                                <div class="CartBtnList">
+                                    <button class="btn"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart</button>
+                                </div>
+                                <div class="SelectFavList">
+                                    <img class="favShop" src="images/favShop.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-12">
+                            <div class="Shop_item Shop_Item_List">
+                                <div class="image">
+                                    <img src="images/Exhibitor_item4.png" alt="">
+                                    <div class="overlay">
+                                        <div class="SelectFav">
+                                            <img class="favShop" src="images/favShop.png" alt="">
+                                            <a href="#"><img class="cartShop" src="images/cartShop.png" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="title">
+                                    <h5 class="text-truncate">The Product Name Will Be Here</h5>
+                                </div>
+                                <div class="rateYo text-center m-auto"></div>
+                                <div class="Reviews">
+                                    <p>Reviews | <span>1</span></p>
+                                </div>
+                                <div class="price">
+                                    <span>22.123 KWD</span>
+                                </div>
+                                <div class="CartBtnList">
+                                    <button class="btn"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart</button>
+                                </div>
+                                <div class="SelectFavList">
+                                    <img class="favShop" src="images/favShop.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-12">
+                            <div class="Shop_item Shop_Item_List">
+                                <div class="image">
+                                    <img src="images/Exhibitor_item5.png" alt="">
+                                    <div class="overlay">
+                                        <div class="SelectFav">
+                                            <img class="favShop" src="images/favShop.png" alt="">
+                                            <a href="#"><img class="cartShop" src="images/cartShop.png" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="title">
+                                    <h5 class="text-truncate">The Product Name Will Be Here</h5>
+                                </div>
+                                <div class="rateYo text-center m-auto"></div>
+                                <div class="Reviews">
+                                    <p>Reviews | <span>1</span></p>
+                                </div>
+                                <div class="price">
+                                    <span>22.123 KWD</span>
+                                </div>
+                                <div class="CartBtnList">
+                                    <button class="btn"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart</button>
+                                </div>
+                                <div class="SelectFavList">
+                                    <img class="favShop" src="images/favShop.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-12">
+                            <div class="Shop_item Shop_Item_List">
+                                <div class="image">
+                                    <img src="images/Exhibitor_item6.png" alt="">
+                                    <div class="overlay">
+                                        <div class="SelectFav">
+                                            <img class="favShop" src="images/favShop.png" alt="">
+                                            <a href="#"><img class="cartShop" src="images/cartShop.png" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="title">
+                                    <h5 class="text-truncate">The Product Name Will Be Here</h5>
+                                </div>
+                                <div class="rateYo text-center m-auto"></div>
+                                <div class="Reviews">
+                                    <p>Reviews | <span>1</span></p>
+                                </div>
+                                <div class="price">
+                                    <span>22.123 KWD</span>
+                                </div>
+                                <div class="CartBtnList">
+                                    <button class="btn"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart</button>
+                                </div>
+                                <div class="SelectFavList">
+                                    <img class="favShop" src="images/favShop.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-12">
+                            <div class="Shop_item Shop_Item_List">
+                                <div class="image">
+                                    <img src="images/Exhibitor_item7.png" alt="">
+                                    <div class="overlay">
+                                        <div class="SelectFav">
+                                            <img class="favShop" src="images/favShop.png" alt="">
+                                            <a href="#"><img class="cartShop" src="images/cartShop.png" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="title">
+                                    <h5 class="text-truncate">The Product Name Will Be Here</h5>
+                                </div>
+                                <div class="rateYo text-center m-auto"></div>
+                                <div class="Reviews">
+                                    <p>Reviews | <span>1</span></p>
+                                </div>
+                                <div class="price">
+                                    <span>22.123 KWD</span>
+                                </div>
+                                <div class="CartBtnList">
+                                    <button class="btn"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart</button>
+                                </div>
+                                <div class="SelectFavList">
+                                    <img class="favShop" src="images/favShop.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-12">
+                            <div class="Shop_item Shop_Item_List">
+                                <div class="image">
+                                    <img src="images/Exhibitor_item8.png" alt="">
+                                    <div class="overlay">
+                                        <div class="SelectFav">
+                                            <img class="favShop" src="images/favShop.png" alt="">
+                                            <a href="#"><img class="cartShop" src="images/cartShop.png" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="title">
+                                    <h5 class="text-truncate">The Product Name Will Be Here</h5>
+                                </div>
+                                <div class="rateYo text-center m-auto"></div>
+                                <div class="Reviews">
+                                    <p>Reviews | <span>1</span></p>
+                                </div>
+                                <div class="price">
+                                    <span>22.123 KWD</span>
+                                </div>
+                                <div class="CartBtnList">
+                                    <button class="btn"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart</button>
+                                </div>
+                                <div class="SelectFavList">
+                                    <img class="favShop" src="images/favShop.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-12">
+                            <div class="Shop_item Shop_Item_List">
+                                <div class="image">
+                                    <img src="images/Exhibitor_item1.png" alt="">
+                                    <div class="overlay">
+                                        <div class="SelectFav">
+                                            <img class="favShop" src="images/favShop.png" alt="">
+                                            <a href="#"><img class="cartShop" src="images/cartShop.png" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="title">
+                                    <h5 class="text-truncate">The Product Name Will Be Here</h5>
+                                </div>
+                                <div class="rateYo text-center m-auto"></div>
+                                <div class="Reviews">
+                                    <p>Reviews | <span>1</span></p>
+                                </div>
+                                <div class="price">
+                                    <span>22.123 KWD</span>
+                                </div>
+                                <div class="CartBtnList">
+                                    <button class="btn"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart</button>
+                                </div>
+                                <div class="SelectFavList">
+                                    <img class="favShop" src="images/favShop.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-12">
+                            <div class="Shop_item Shop_Item_List">
+                                <div class="image">
+                                    <img src="images/Exhibitor_item2.png" alt="">
+                                    <div class="overlay">
+                                        <div class="SelectFav">
+                                            <img class="favShop" src="images/favShop.png" alt="">
+                                            <a href="#"><img class="cartShop" src="images/cartShop.png" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="title">
+                                    <h5 class="text-truncate">The Product Name Will Be Here</h5>
+                                </div>
+                                <div class="rateYo text-center m-auto"></div>
+                                <div class="Reviews">
+                                    <p>Reviews | <span>1</span></p>
+                                </div>
+                                <div class="price">
+                                    <span>22.123 KWD</span>
+                                </div>
+                                <div class="CartBtnList">
+                                    <button class="btn"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart</button>
+                                </div>
+                                <div class="SelectFavList">
+                                    <img class="favShop" src="images/favShop.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-12">
+                            <div class="Shop_item Shop_Item_List">
+                                <div class="image">
+                                    <img src="images/Exhibitor_item3.png" alt="">
+                                    <div class="overlay">
+                                        <div class="SelectFav">
+                                            <img class="favShop" src="images/favShop.png" alt="">
+                                            <a href="#"><img class="cartShop" src="images/cartShop.png" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="title">
+                                    <h5 class="text-truncate">The Product Name Will Be Here</h5>
+                                </div>
+                                <div class="rateYo text-center m-auto"></div>
+                                <div class="Reviews">
+                                    <p>Reviews | <span>1</span></p>
+                                </div>
+                                <div class="price">
+                                    <span>22.123 KWD</span>
+                                </div>
+                                <div class="CartBtnList">
+                                    <button class="btn"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart</button>
+                                </div>
+                                <div class="SelectFavList">
+                                    <img class="favShop" src="images/favShop.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-12">
+                            <div class="Shop_item Shop_Item_List">
+                                <div class="image">
+                                    <img src="images/Exhibitor_item4.png" alt="">
+                                    <div class="overlay">
+                                        <div class="SelectFav">
+                                            <img class="favShop" src="images/favShop.png" alt="">
+                                            <a href="#"><img class="cartShop" src="images/cartShop.png" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="title">
+                                    <h5 class="text-truncate">The Product Name Will Be Here</h5>
+                                </div>
+                                <div class="rateYo text-center m-auto"></div>
+                                <div class="Reviews">
+                                    <p>Reviews | <span>1</span></p>
+                                </div>
+                                <div class="price">
+                                    <span>22.123 KWD</span>
+                                </div>
+                                <div class="CartBtnList">
+                                    <button class="btn"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart</button>
+                                </div>
+                                <div class="SelectFavList">
+                                    <img class="favShop" src="images/favShop.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-12">
+                            <div class="Shop_item Shop_Item_List">
+                                <div class="image">
+                                    <img src="images/Exhibitor_item5.png" alt="">
+                                    <div class="overlay">
+                                        <div class="SelectFav">
+                                            <img class="favShop" src="images/favShop.png" alt="">
+                                            <a href="#"><img class="cartShop" src="images/cartShop.png" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="title">
+                                    <h5 class="text-truncate">The Product Name Will Be Here</h5>
+                                </div>
+                                <div class="rateYo text-center m-auto"></div>
+                                <div class="Reviews">
+                                    <p>Reviews | <span>1</span></p>
+                                </div>
+                                <div class="price">
+                                    <span>22.123 KWD</span>
+                                </div>
+                                <div class="CartBtnList">
+                                    <button class="btn"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart</button>
+                                </div>
+                                <div class="SelectFavList">
+                                    <img class="favShop" src="images/favShop.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-12">
+                            <div class="Shop_item Shop_Item_List">
+                                <div class="image">
+                                    <img src="images/Exhibitor_item6.png" alt="">
+                                    <div class="overlay">
+                                        <div class="SelectFav">
+                                            <img class="favShop" src="images/favShop.png" alt="">
+                                            <a href="#"><img class="cartShop" src="images/cartShop.png" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="title">
+                                    <h5 class="text-truncate">The Product Name Will Be Here</h5>
+                                </div>
+                                <div class="rateYo text-center m-auto"></div>
+                                <div class="Reviews">
+                                    <p>Reviews | <span>1</span></p>
+                                </div>
+                                <div class="price">
+                                    <span>22.123 KWD</span>
+                                </div>
+                                <div class="CartBtnList">
+                                    <button class="btn"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart</button>
+                                </div>
+                                <div class="SelectFavList">
+                                    <img class="favShop" src="images/favShop.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-12">
+                            <div class="Shop_item Shop_Item_List">
+                                <div class="image">
+                                    <img src="images/Exhibitor_item7.png" alt="">
+                                    <div class="overlay">
+                                        <div class="SelectFav">
+                                            <img class="favShop" src="images/favShop.png" alt="">
+                                            <a href="#"><img class="cartShop" src="images/cartShop.png" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="title">
+                                    <h5 class="text-truncate">The Product Name Will Be Here</h5>
+                                </div>
+                                <div class="rateYo text-center m-auto"></div>
+                                <div class="Reviews">
+                                    <p>Reviews | <span>1</span></p>
+                                </div>
+                                <div class="price">
+                                    <span>22.123 KWD</span>
+                                </div>
+                                <div class="CartBtnList">
+                                    <button class="btn"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart</button>
+                                </div>
+                                <div class="SelectFavList">
+                                    <img class="favShop" src="images/favShop.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-12">
+                            <div class="Shop_item Shop_Item_List">
+                                <div class="image">
+                                    <img src="images/Exhibitor_item8.png" alt="">
+                                    <div class="overlay">
+                                        <div class="SelectFav">
+                                            <img class="favShop" src="images/favShop.png" alt="">
+                                            <a href="#"><img class="cartShop" src="images/cartShop.png" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="title">
+                                    <h5 class="text-truncate">The Product Name Will Be Here</h5>
+                                </div>
+                                <div class="rateYo text-center m-auto"></div>
+                                <div class="Reviews">
+                                    <p>Reviews | <span>1</span></p>
+                                </div>
+                                <div class="price">
+                                    <span>22.123 KWD</span>
+                                </div>
+                                <div class="CartBtnList">
+                                    <button class="btn"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart</button>
+                                </div>
+                                <div class="SelectFavList">
+                                    <img class="favShop" src="images/favShop.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-12">
+                            <div class="Shop_item Shop_Item_List">
+                                <div class="image">
+                                    <img src="images/Exhibitor_item1.png" alt="">
+                                    <div class="overlay">
+                                        <div class="SelectFav">
+                                            <img class="favShop" src="images/favShop.png" alt="">
+                                            <a href="#"><img class="cartShop" src="images/cartShop.png" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="title">
+                                    <h5 class="text-truncate">The Product Name Will Be Here</h5>
+                                </div>
+                                <div class="rateYo text-center m-auto"></div>
+                                <div class="Reviews">
+                                    <p>Reviews | <span>1</span></p>
+                                </div>
+                                <div class="price">
+                                    <span>22.123 KWD</span>
+                                </div>
+                                <div class="CartBtnList">
+                                    <button class="btn"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart</button>
+                                </div>
+                                <div class="SelectFavList">
+                                    <img class="favShop" src="images/favShop.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-12">
+                            <div class="Shop_item Shop_Item_List">
+                                <div class="image">
+                                    <img src="images/Exhibitor_item2.png" alt="">
+                                    <div class="overlay">
+                                        <div class="SelectFav">
+                                            <img class="favShop" src="images/favShop.png" alt="">
+                                            <a href="#"><img class="cartShop" src="images/cartShop.png" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="title">
+                                    <h5 class="text-truncate">The Product Name Will Be Here</h5>
+                                </div>
+                                <div class="rateYo text-center m-auto"></div>
+                                <div class="Reviews">
+                                    <p>Reviews | <span>1</span></p>
+                                </div>
+                                <div class="price">
+                                    <span>22.123 KWD</span>
+                                </div>
+                                <div class="CartBtnList">
+                                    <button class="btn"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart</button>
+                                </div>
+                                <div class="SelectFavList">
+                                    <img class="favShop" src="images/favShop.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-12">
+                            <div class="Shop_item Shop_Item_List">
+                                <div class="image">
+                                    <img src="images/Exhibitor_item3.png" alt="">
+                                    <div class="overlay">
+                                        <div class="SelectFav">
+                                            <img class="favShop" src="images/favShop.png" alt="">
+                                            <a href="#"><img class="cartShop" src="images/cartShop.png" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="title">
+                                    <h5 class="text-truncate">The Product Name Will Be Here</h5>
+                                </div>
+                                <div class="rateYo text-center m-auto"></div>
+                                <div class="Reviews">
+                                    <p>Reviews | <span>1</span></p>
+                                </div>
+                                <div class="price">
+                                    <span>22.123 KWD</span>
+                                </div>
+                                <div class="CartBtnList">
+                                    <button class="btn"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart</button>
+                                </div>
+                                <div class="SelectFavList">
+                                    <img class="favShop" src="images/favShop.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-12">
+                            <div class="Shop_item Shop_Item_List">
+                                <div class="image">
+                                    <img src="images/Exhibitor_item4.png" alt="">
+                                    <div class="overlay">
+                                        <div class="SelectFav">
+                                            <img class="favShop" src="images/favShop.png" alt="">
+                                            <a href="#"><img class="cartShop" src="images/cartShop.png" alt=""></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="title">
+                                    <h5 class="text-truncate">The Product Name Will Be Here</h5>
+                                </div>
+                                <div class="rateYo text-center m-auto"></div>
+                                <div class="Reviews">
+                                    <p>Reviews | <span>1</span></p>
+                                </div>
+                                <div class="price">
+                                    <span>22.123 KWD</span>
+                                </div>
+                                <div class="CartBtnList">
+                                    <button class="btn"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Shopping Cart</button>
+                                </div>
+                                <div class="SelectFavList">
+                                    <img class="favShop" src="images/favShop.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="pagination-container"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End Shops -->
+
+
+    <!-- Start Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-3 col-sm-6 col-12">
+                    <ul class="list-unstyled footer_list">
+                        <li class="widget-container widget_nav_menu">
+                            <h1 class="title-widget">Information</h1>
+                            <ul class="linksList">
+                                <li><a href="#">Sitemap</a></li>
+                                <li><a href="#">Shipping & returns</a></li>
+                                <li><a href="#">Privacy notice</a></li>
+                                <li><a href="#">Conditions of Use</a></li>
+                                <li><a href="#">About us</a></li>
+                                <li><a href="#">Contact us</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 col-sm-6 col-12">
+                    <ul class="list-unstyled footer_list">
+                        <li class="widget-container widget_nav_menu">
+                            <h1 class="title-widget">Customer service</h1>
+                            <ul class="linksList">
+                                <li><a href="#">Search</a></li>
+                                <li><a href="#">Recently viewed</a></li>
+                                <li><a href="#">New products</a></li>
+                                <li><a href="#">Featured products</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 col-sm-6 col-12">
+                    <ul class="list-unstyled footer_list">
+                        <li class="widget-container widget_nav_menu">
+                            <h1 class="title-widget">My Account</h1>
+                            <ul class="linksList">
+                                <li><a href="#">My Account</a></li>
+                                <li><a href="#">My Orders</a></li>
+                                <li><a href="#">My Addresses</a></li>
+                                <li><a href="#">Shopping Cart</a></li>
+                                <li><a href="#">Favourite List</a></li>
+                                <li><a href="#">Apply For Vendor Account</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 col-sm-6 col-12">
+                    <ul class="list-unstyled">
+                        <li class="widget-container widget_nav_menu">
+                            <h1 class="title-widget">Follow Us</h1>
+                            <ul class="SocialList">
+                                <li>
+                                    <div class="social">
+                                        <ul>
+                                            <li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                                            <li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                                            <li><a href="#"><i class="fa fa-youtube-play" aria-hidden="true"></i></a>
+                                            </li>
+                                            <li><a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+                                            <li><a href="#"><i class="fa fa-snapchat" aria-hidden="true"></i></a></li>
+                                            <li><a href="#"><i class="fa fa-whatsapp" aria-hidden="true"></i></a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="newsteller">
+                                        <span>Newsletter</span>
+                                        <div class="email-box">
+                                            <i class="fa fa-envelope"></i>
+                                            <input type="text" class="form-control subscribeInp"
+                                                placeholder="Enter your email here...">
+                                            <div class="subscribeButton">
+                                                <button class="btn">Subscribe</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+
+
+            </div>
+            <div class="footer-bottom">
+                <div class="row">
+
+                    <div class="col-sm-8 col-12 p-0">
+                        <div class="language">
+                            <p>Copyright © 2020 Expo35. All rights reserved.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-4 col-12 p-0">
+                        <div class="copyright">
+                            <p>Developed by <a href="#"><img src="images/HardTask_logo.png" alt=""></a></p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- End Footer -->
+
+    <!-- Start Scroll To Top  -->
+    <div class="scroll_top">
+        <i class="fa fa-angle-up" aria-hidden="true"></i>
+    </div>
+    <!-- End Scroll To Top -->
+
+
+    <div class="modal fade" id="SearchModel" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content SearchModelContent">
+                <form action="">
+                    <div class="search_box_popup">
+                        <input class="search_input" type="search" placeholder="Search..." />
+                        <input class="search_btn" type="submit" value="Search" />
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/swiper.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.countTo.js"></script>
+    <script src="js/jquery.rateyo.min.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script>
+        new WOW().init();
+    </script>
+    <script src="js/jquery.simplePagination.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+
+        if ($(window).width() < 768) {
+            $('.Shop_item').removeClass('Shop_Item_List');
+        }
+        else {
+            $('.Shop_item').addClass('Shop_Item_List');
+        }
+
+        $(window).resize(function () {
+            if ($(window).width() < 768) {
+                $('.Shop_item').removeClass('Shop_Item_List');
+            }
+            else {
+                $('.Shop_item').addClass('Shop_Item_List');
+            }
+        });
+
+
+        $(function () {
+            $(".rateYo").rateYo({
+                starWidth: "20px",
+                rating: 3,
+                spacing: "1px",
+                ratedFill: "#DFC078",
+                normalFill: "#DDD"
+            });
+        });
+
+        var items = $(".Shop_item");
+        var numItems = items.length;
+        var perPage = 9;
+
+        items.slice(perPage).hide();
+
+        if (numItems > perPage) {
+            $('#pagination-container').pagination({
+                items: numItems,
+                itemsOnPage: perPage,
+                prevText: "&laquo;",
+                nextText: "&raquo;",
+                onPageClick: function (pageNumber) {
+                    var showFrom = perPage * (pageNumber - 1);
+                    var showTo = showFrom + perPage;
+                    items.hide().slice(showFrom, showTo).show();
+                }
+            });
+        }
+
+        var swiper = new Swiper('.swiper-container', {
+            centeredSlides: true,
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+        });
+
+        if ($.isFunction('owlCarousel')) {
+            $(".carousel").owlCarousel();
+        }
+    </script>
+</body>
+
+</html>

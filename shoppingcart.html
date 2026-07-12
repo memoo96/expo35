@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="Keywords" content="Expo 35 - more description" />
+    <meta name="description" content="Expo 35 - more description" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Expo 35</title>
+    <link rel="icon" type="image/png" href="images/icon.png" />
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="css/font-awesome.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/swiper.css" />
+    <link rel="stylesheet" type="text/css" href="css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="css/animate.css">
+    <link href="https://fonts.googleapis.com/css?family=Poppins&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Cairo&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+
+<body>
+    <div class="Body_overlay"></div>
+    <!-- Start head Section -->
+    <div class="headSection fixed-top">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-12">
+                    <div class="Links">
+                        <ul>
+                            <li><a href="#">Exhibitor</a></li>
+                            <li><a href="#">Visitor</a></li>
+                            <li><a href="#">Login</a></li>
+                            <li>
+                                <select class="form-control" id="lang" name="lang" required>
+                                    <option value="En">English</option>
+                                    <option value="Ar">Arabic</option>
+                                </select>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End head Section -->
+
+    <!-- Start navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-light navbar-new-top">
+        <div class="col-lg-3">
+            <a href="#" class="navbar-brand">
+                <img src="images/logo.svg" alt="">
+            </a>
+            <i class="fa fa-search Search_Icon formobile" data-toggle="modal" data-target="#SearchModel"
+                aria-hidden="true"></i>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="row">
+                <div class="col-12">
+                    <div class="search-box">
+                        <a href="#"><i class="fa fa-search"></i></a>
+                        <input type="text" class="form-control" placeholder="Search...">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-3">
+            <div class="links">
+                <ul>
+                    <li>
+                        <a href="#" data-toggle="tooltip" title="Favourite" data-placement="bottom">
+                            <img class="fav" src="images/fav.png" alt="">
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" data-toggle="tooltip" title="Cart" data-placement="bottom">
+                            <img class="cart" src="images/cart.png" alt="">
+                            <div class="CartNumber">
+                                <h5>3</h5>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </nav>
+
+    <nav class="navbar navbar-expand-lg fixed-top navbar-light navbar-new-bottom">
+        <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarContent"
+            aria-controls="#navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span id="CloseNavMenu" class="mx-2 close"><img src="images/cancel.svg" alt=""></span>
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="col-12">
+            <div id="navbarContent" class="collapse navbar-collapse">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a href="#" class="nav-link active">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a id="dropdownMenu1" href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"
+                            class="nav-link dropdown-toggle">Categories</a>
+                        <ul aria-labelledby="dropdownMenu1" class="dropdown-menu border-0">
+                            <li class="dropdown-submenu">
+                                <a id="dropdownMenu2" href="#" role="button" data-toggle="dropdown" aria-haspopup="true"
+                                    aria-expanded="false" class="dropdown-item dropdown-toggle">Category 1</a>
+                                <ul id="dropdownMenu_2" aria-labelledby="dropdownMenu2" class="dropdown-menu border-0">
+                                    <li><a href="#" class="dropdown-item">Subcategory 1</a></li>
+                                    <li><a href="#" class="dropdown-item">Subcategory 2</a></li>
+                                    <li><a href="#" class="dropdown-item">Subcategory 3</a></li>
+                                    <li><a href="#" class="dropdown-item">Subcategory 4</a></li>
+                                    <li><a href="#" class="dropdown-item">Subcategory 5</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#" class="dropdown-item">Category 2</a></li>
+                            <li><a href="#" class="dropdown-item">Category 3</a></li>
+                            <li><a href="#" class="dropdown-item">Category 4</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="#" class="nav-link">News</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">Conferences</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">Contact Us</a></li>
+                    <li class="formobile nav-item">
+                        <a href="#" class="nav-link">
+                            <img class="fav" src="images/favwhite.png" alt="">
+                            My Favourites
+                        </a>
+                    </li>
+                    <li class="formobile nav-item">
+                        <a href="#" class="nav-link">
+                            <img class="cart" src="images/cartwhite.png" alt="">
+                            Shopping Cart
+                        </a>
+                    </li>
+                    <li class="formobile nav-item">
+                        <a href="#" class="nav-link">Exhibitor</a>
+                    </li>
+                    <li class="formobile nav-item">
+                        <a href="#" class="nav-link">Visitor</a>
+                    </li>
+                    <li class="formobile nav-item">
+                        <a href="#" class="nav-link">Login</a>
+                    </li>
+                    <li class="formobile nav-item">
+                        <a href="#" class="nav-link Arabic">عربي</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </nav>
+    <!-- End navbar -->
+
+    <!-- Start MyAddress -->
+    <section id="ShoppingCart">
+        <div class="container">
+            <div class="Section_title">
+                <ul>
+                    <li><img src="images/for_title.png" alt=""></li>
+                    <li>
+                        <h2>Shopping Cart</h2>
+                    </li>
+                    <li><img src="images/for_title.png" alt=""></li>
+                </ul>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="Content">
+                        <div class="table-responsive">
+                            <table class="table table-striped table-responsive-stack table-bordered">
+                                <thead>
+                                    <tr>
+                                        <th>Image</th>
+                                        <th>Product</th>
+                                        <th>Price</th>
+                                        <th>Qty</th>
+                                        <th>Total</th>
+                                        <th></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+
+                                    <tr>
+                                        <td><img class="productImg" src="images/Exhibitor_item1.png" alt=""></td>
+                                        <td><span class="Product_title">Product Name</span></td>
+                                        <td><span class="Product_price">8.500 KWD</span></td>
+                                        <td>2</td>
+                                        <td><span class="Product_price">16.500 KWD</span></td>
+                                        <td><i class="fa fa-times deletecard" aria-hidden="true"></i></td>
+                                    </tr>
+
+                                    <tr>
+                                        <td><img class="productImg" src="images/Exhibitor_item2.png" alt=""></td>
+                                        <td><span class="Product_title">Product Name</span></td>
+                                        <td><span class="Product_price">8.500 KWD</span></td>
+                                        <td>2</td>
+                                        <td><span class="Product_price">16.500 KWD</span></td>
+                                        <td><i class="fa fa-times deletecard" aria-hidden="true"></i></td>
+                                    </tr>
+
+                                    <tr>
+                                        <td><img class="productImg" src="images/Exhibitor_item3.png" alt=""></td>
+                                        <td><span class="Product_title">Product Name</span></td>
+                                        <td><span class="Product_price">8.500 KWD</span></td>
+                                        <td>2</td>
+                                        <td><span class="Product_price">16.500 KWD</span></td>
+                                        <td><i class="fa fa-times deletecard" aria-hidden="true"></i></td>
+                                    </tr>
+
+                                    <tr>
+                                        <td><img class="productImg" src="images/Exhibitor_item4.png" alt=""></td>
+                                        <td><span class="Product_title">Product Name</span></td>
+                                        <td><span class="Product_price">8.500 KWD</span></td>
+                                        <td>2</td>
+                                        <td><span class="Product_price">16.500 KWD</span></td>
+                                        <td><i class="fa fa-times deletecard" aria-hidden="true"></i></td>
+                                    </tr>
+
+
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12">
+                    <div class="row">
+                        <div class="col-lg-6 col-12">
+                            <div class="totalPrice">
+                              <div class="row">
+
+                                <div class="col-6">
+                                    <div class="title">
+                                        <span>Sub-Total</span>
+                                    </div>
+                                </div>
+
+                                <div class="col-6">
+                                    <div class="price">
+                                        <span>45 KWD</span>
+                                    </div>
+                                </div>
+
+                                <div class="col-6">
+                                    <div class="title">
+                                        <span>Shipping</span>
+                                    </div>
+                                </div>
+
+                                <div class="col-6">
+                                    <div class="price">
+                                        <span>450 KWD</span>
+                                    </div>
+                                </div>
+
+                                <div class="col-6">
+                                    <div class="title mb-0">
+                                        <span class="titleTotal">Total</span>
+                                    </div>
+                                </div>
+
+                                <div class="col-6">
+                                    <div class="price mb-0">
+                                        <span class="priceTotal">45300 KWD</span>
+                                    </div>
+                                </div>
+
+                              </div>
+                              <hr>
+                                <div class="row">
+                                    <div class="col-sm-6 col-12">
+                                        <div class="checkoutBtn">
+                                            <button class="btn">Checkout</button>
+                                        </div>
+                                    </div> 
+                                    <div class="col-sm-6 col-12">
+                                        <div class="ContinueBtn">
+                                            <button class="btn">Continue Shopping</button>
+                                        </div>
+                                    </div>
+                                </div>  
+                            </div>
+                          
+                        </div>
+                        <div class="col-lg-6 col-12">
+                            <div class="DiscountCode">
+                                <div class="title">
+                                    <span>Discount Code</span>
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" class="form-control" id="coupon" aria-describedby="coupon"
+                                        placeholder="Enter your coupon here">
+                                </div>
+                                <div class="couponBtn">
+                                    <button class="btn">Apply Coupon</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End MyAddress -->
+
+    <!-- Start Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-3 col-sm-6 col-12">
+                    <ul class="list-unstyled footer_list">
+                        <li class="widget-container widget_nav_menu">
+                            <h1 class="title-widget">Information</h1>
+                            <ul class="linksList">
+                                <li><a href="#">Sitemap</a></li>
+                                <li><a href="#">Shipping & returns</a></li>
+                                <li><a href="#">Privacy notice</a></li>
+                                <li><a href="#">Conditions of Use</a></li>
+                                <li><a href="#">About us</a></li>
+                                <li><a href="#">Contact us</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 col-sm-6 col-12">
+                    <ul class="list-unstyled footer_list">
+                        <li class="widget-container widget_nav_menu">
+                            <h1 class="title-widget">Customer service</h1>
+                            <ul class="linksList">
+                                <li><a href="#">Search</a></li>
+                                <li><a href="#">Recently viewed</a></li>
+                                <li><a href="#">New products</a></li>
+                                <li><a href="#">Featured products</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 col-sm-6 col-12">
+                    <ul class="list-unstyled footer_list">
+                        <li class="widget-container widget_nav_menu">
+                            <h1 class="title-widget">My Account</h1>
+                            <ul class="linksList">
+                                <li><a href="#">My Account</a></li>
+                                <li><a href="#">My Orders</a></li>
+                                <li><a href="#">My Addresses</a></li>
+                                <li><a href="#">Shopping Cart</a></li>
+                                <li><a href="#">Favourite List</a></li>
+                                <li><a href="#">Apply For Vendor Account</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 col-sm-6 col-12">
+                    <ul class="list-unstyled">
+                        <li class="widget-container widget_nav_menu">
+                            <h1 class="title-widget">Follow Us</h1>
+                            <ul class="SocialList">
+                                <li>
+                                    <div class="social">
+                                        <ul>
+                                            <li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                                            <li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                                            <li><a href="#"><i class="fa fa-youtube-play" aria-hidden="true"></i></a>
+                                            </li>
+                                            <li><a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+                                            <li><a href="#"><i class="fa fa-snapchat" aria-hidden="true"></i></a></li>
+                                            <li><a href="#"><i class="fa fa-whatsapp" aria-hidden="true"></i></a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="newsteller">
+                                        <span>Newsletter</span>
+                                        <div class="email-box">
+                                            <i class="fa fa-envelope"></i>
+                                            <input type="text" class="form-control subscribeInp"
+                                                placeholder="Enter your email here...">
+                                            <div class="subscribeButton">
+                                                <button class="btn">Subscribe</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+
+
+            </div>
+            <div class="footer-bottom">
+                <div class="row">
+
+                    <div class="col-sm-8 col-12 p-0">
+                        <div class="language">
+                            <p>Copyright © 2020 Expo35. All rights reserved.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-4 col-12 p-0">
+                        <div class="copyright">
+                            <p>Developed by <a href="#"><img src="images/HardTask_logo.png" alt=""></a></p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- End Footer -->
+
+    <!-- Start Scroll To Top  -->
+    <div class="scroll_top">
+        <i class="fa fa-angle-up" aria-hidden="true"></i>
+    </div>
+    <!-- End Scroll To Top -->
+
+
+    <div class="modal fade" id="SearchModel" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content SearchModelContent">
+                <form action="">
+                    <div class="search_box_popup">
+                        <input class="search_input" type="search" placeholder="Search..." />
+                        <input class="search_btn" type="submit" value="Search" />
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/swiper.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.countTo.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script>
+        new WOW().init();
+    </script>
+    <script src="js/script.js"></script>
+    <script>
+
+        $(".owl-carousel").owlCarousel({
+            loop: true,
+            margin: 30,
+            rtl: $('body').css('direction') == 'rtl',
+            nav: true,
+            autoplay: true,
+            navText: [
+                '<i class="fa fa-angle-left"></i>',
+                '<i class="fa fa-angle-right"></i>'
+            ],
+            responsive: {
+                0: {
+                    items: 1
+                },
+                600: {
+                    items: 2
+                },
+                750: {
+                    items: 2
+                },
+                1000: {
+                    items: 3
+                }
+            }
+        });
+
+        var swiper = new Swiper('.swiper-container', {
+            centeredSlides: true,
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+        });
+
+        if ($.isFunction('owlCarousel')) {
+            $(".carousel").owlCarousel();
+        }
+    </script>
+</body>
+
+</html>
